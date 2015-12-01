@@ -1,6 +1,6 @@
 ###Application screenshots
 
-The home page of the application looks like this.
+To reach the home page, click the Tomato icon in the upper left corner.
 
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-home.PNG)
 
@@ -29,6 +29,10 @@ For any other questions, go to the help page.
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-help.PNG)
 
 To access your profile, log in then go to the profile page.
+ 
+![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-profile.PNG)
+
+Please remember to log out!
  
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-profile.PNG)
 

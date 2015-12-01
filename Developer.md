@@ -13,9 +13,9 @@ Select the Tomato directory as your project location and select finish.
 
 Now go back to your CLI and change to the Tomato app directory using:
     
-    ```
-    cd Tomato/app
-    ```
+```
+cd Tomato/app
+```
     
 Invoke the application for the first time using:
     
@@ -39,4 +39,6 @@ Once it is complete, go to your web browser and enter:
 http://localhost:3000/
 ```
 
-Meteor will refresh itself within the browser window as you develop on IntelliJ.
+Meteor will refresh itself within the browser window as you develop on IntelliJ.  
+
+Now you're ready to start developing Textbook Exchnage!
