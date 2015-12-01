@@ -1,5 +1,3 @@
-#Getting Started
-
 To get started with contributing, you will need: [Meteor](https://www.meteor.com/), [GitHub](https://github.com/), 
 [IntelliJ](https://www.jetbrains.com/idea/), and a modern web browser. 
 
