@@ -8,6 +8,8 @@ To list all of the textbooks, go to the list textbook page.
 If you have an admin account, you will be able to add, edit, and delete textbooks from this page.  Simply click on the link for the appropriate action.  All other users may use this page to look up ICS textbooks. 
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-listtextbook.PNG)
 
+
+
 ##Buy Offers 
 To list all of the buy offers, log in then go to the list buy offers page.
 Buy offers are where students list a book that they are looking to buy. You can either browse                    current offers or add you own. Adding and offer requires the user enter the following:
@@ -44,9 +46,6 @@ Please remember to log out!
 
 ###Admin application screenshots
  
-To add a textbook, go to the add textbook page.
- 
-![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-addtextbook.PNG)
 
 To edit or delete a textbook, click on the Edit or Delete link from the list textbook page.
  
