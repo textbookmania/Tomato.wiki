@@ -1,6 +1,5 @@
 # Contact Us
-If you have any questions, then you can reach the developers of the system listed below.
-Post your questions via the Meteor tag on [stackoverflow](http://stackoverflow.com/questions/tagged/meteor). 
+If you have any questions post your questions via the Meteor tag on [stackoverflow](http://stackoverflow.com/questions/tagged/meteor), then reach the developers of the system listed below.
 ### Contact Information:
 1. Samson Chun
   - Email: skchun@hawaii.edu
