@@ -1,5 +1,5 @@
 #This is the User Guide
-## When you first reach the home page, log in using the button at the top right corner
+# When you first reach the home page, log in using the button at the top right corner
 
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-home.PNG)
 
