@@ -1,4 +1,4 @@
-###User Guide
+#User Guide
 To reach the home page, click the Tomato icon in the upper left corner.
 
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-home.PNG)
