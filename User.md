@@ -1,5 +1,6 @@
-#This is the User Guide
-# When you first reach the home page, log in using the button at the top right corner
+#This is the User Guide  
+
+ When you first reach the home page, log in using the button at the top right corner
 
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-home.PNG)
 
@@ -17,7 +18,8 @@ At this point, you can post your very own offer. To get started, choose the 'Add
 ![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-listbuyoffer.PNG)  
 Click 'Submit' and now you can view that off under 'List Sell Offers'
 
-![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-listselloffer.PNG)
+![](https://raw.githubusercontent.com/textbookmania/Tomato/master/doc/tomato-listselloffer.PNG)  
+A Buy offer is created the same way except through the 'Buy Offers Menu'
 
 
 ##Matches
